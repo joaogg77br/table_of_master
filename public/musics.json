@@ -1,0 +1,37 @@
+[
+  {
+    "command":"m!play https://www.youtube.com/watch?v=MEDTO4aLTgg",
+    "nome":"Battle 1",
+    "color":"warning"
+  },
+  {
+    "command":"m!play https://soundcloud.com/loglog-games/1-for-better-tomorrow-120bpm?in=loglog-games/sets/combat-pack-vol-1",
+    "nome":"Algozes verdes",
+    "color":"danger"
+  },
+  {
+    "command":"m!play https://www.youtube.com/watch?v=jERsNhdXEys&list=PL-Zz60od4VKbu0ZkJ9T18x9fYkXbPwcam",
+    "nome":"Melancolia",
+    "color":"secondary"
+  },
+  {
+    "command":"m!play https://www.youtube.com/watch?v=jr0-xwASwEM&list=PL-Zz60od4VKbu0ZkJ9T18x9fYkXbPwcam&index=2",
+    "nome":"Decisão",
+    "color":"success"
+  },
+  {
+    "command":"m!play https://www.youtube.com/watch?v=gRVm7wjB8JM&list=PL-Zz60od4VKbu0ZkJ9T18x9fYkXbPwcam&index=6",
+    "nome":"Tranquilidade dos ermos",
+    "color":"success"
+  },
+  {
+    "command":"m!play https://www.youtube.com/watch?v=9D4QIf4Ot7o&list=PL-Zz60od4VKbu0ZkJ9T18x9fYkXbPwcam&index=7",
+    "nome":"Final boss",
+    "color":"danger"
+  },
+  {
+    "command":"m!play https://www.youtube.com/watch?v=jFM-hx5zRNI&list=PL-Zz60od4VKbu0ZkJ9T18x9fYkXbPwcam&index=5",
+    "nome":"Morte.",
+    "color":"contrast"
+  }
+]
